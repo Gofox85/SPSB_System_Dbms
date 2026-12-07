@@ -1,6 +1,6 @@
 # Smart Parking Slot Booking System
 
-A simple Java-based parking slot booking system with JavaFX frontend and MySQL database.
+A simple Java-based parking slot booking system with JavaFX frontend and Oracle JDBC database.
 
 ## Features
 
